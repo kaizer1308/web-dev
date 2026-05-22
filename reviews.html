@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter-Strike 2 Guide | Reviews</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Counter-Strike 2 guide home">
+        <span class="brand-mark">CS2</span>
+        <span>CS2 Guide</span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="gameplay.html">Gameplay</a>
+        <a href="maps.html">Maps</a>
+        <a class="active" href="reviews.html">Reviews</a>
+        <a href="esports.html">Esports</a>
+        <a href="impact.html">Impact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Use light theme">☾</button>
+        <button class="menu-button" type="button" data-menu-toggle aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Reviews</h1>
+        <p>
+          The game has a very large review history on Steam. This page combines
+          official review data with a small local review form.
+        </p>
+        <div class="media-frame">
+          <img src="assets/images/reviews.jpg" alt="Counter-Strike 2 screenshot used on the review page">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container review-grid">
+        <div class="panel">
+          <h2 class="section-title">Steam Summary</h2>
+          <p>
+            Checked on 11 May 2026 through the Steam review API:
+            Counter-Strike 2 is listed as <strong>Very Positive</strong>.
+          </p>
+
+          <div class="score-card">
+            <strong>Positive reviews</strong>
+            <span>8,262,889</span>
+            <div class="score-bar" data-score="86"><span></span></div>
+          </div>
+
+          <div class="score-card">
+            <strong>Negative reviews</strong>
+            <span>1,327,863</span>
+            <div class="score-bar" data-score="14"><span></span></div>
+          </div>
+
+          <p class="source-note">
+            Total reviews checked: 9,590,752. Numbers may change because Steam
+            reviews are live data.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h2 class="section-title">Add a Local Review</h2>
+          <form class="review-form" data-review-form>
+            <label>
+              Name
+              <input type="text" name="name" maxlength="30" placeholder="Your name">
+            </label>
+            <label>
+              Rating
+              <select name="rating">
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Good</option>
+                <option value="3">3 - Average</option>
+                <option value="2">2 - Weak</option>
+                <option value="1">1 - Poor</option>
+              </select>
+            </label>
+            <label>
+              Comment
+              <textarea name="comment" maxlength="160" placeholder="Write a short review"></textarea>
+            </label>
+            <button class="button" type="submit">Add Review</button>
+            <p class="form-message" data-form-message></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Student Review Examples</h2>
+          <p>
+            These example reviews show the kind of short comments visitors could add.
+          </p>
+        </div>
+
+        <div class="review-list" data-review-list>
+          <article class="review-item">
+            <strong>Amin</strong>
+            <span>4/5</span>
+            <p>The tactics are interesting because one good smoke can change a round.</p>
+          </article>
+          <article class="review-item">
+            <strong>Layla</strong>
+            <span>5/5</span>
+            <p>It is exciting to watch because every round can turn around quickly.</p>
+          </article>
+          <article class="review-item">
+            <strong>Sam</strong>
+            <span>3/5</span>
+            <p>The skill gap can be difficult for beginners, but learning maps helps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>CS2 Guide</strong>
+        <p class="source-note">Review data source: Steam app reviews API for app 730.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://store.steampowered.com/appreviews/730?json=1" target="_blank" rel="noreferrer">Steam Reviews API</a>
+        <a href="esports.html">Next: Esports</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
